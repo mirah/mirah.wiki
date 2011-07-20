@@ -32,12 +32,12 @@ With these rough principals in mind, there are a few other general goals:
 
 Because Ruby has a very flexible syntax already, syntax enhancements come in the form of special-casing method names, constant access, and the like to compile to keyword-like behaviors. As a result, the parser for Mirah is largely complete already, only AST (Abstract Syntax Tree) transformations are necessary to expand the language's capabilities.
 
-Type declarations should be minimized, but not necessarily eliminated. To support this goal, Mirah provides local type inference by the [[TheTyper]], which provides the majority of the benefit of type inference without the much-higher complexity of full-system (e.g. [Hindley-Milner][1]) type inference.
+Type declarations should be minimized, but not necessarily eliminated. To support this goal, Mirah provides local type inference by the typer, which provides the majority of the benefit of type inference without the much-higher complexity of full-system (e.g. [Hindley-Milner][1]) type inference.
 
 In general, Mirah could be seen as a "Ruby with static types", though Mirah is not Ruby. It does not share Ruby's type system, core classes, standard library, or even execution model, since none of these things are imposed upon Mirah programs by the Mirah language.
 
 Mirah is more a repurposing of Ruby's syntax to a flexible toolchain suitable for compiling to any number of type systems and runtimes with maximum performance.
 
-  - MirahSamples
+  - [[MirahSamples]]
 
  [1]: http://en.wikipedia.org/wiki/Type_inference
