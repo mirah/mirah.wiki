@@ -43,10 +43,10 @@ Then check out the examples directory in the distribution or on Github here: <ht
 
 ### [[Contributing & Commit Access]]
 
-This Wiki
+Wiki
 =========
 
-The Mirah.org site and wiki are actually written in Mirah and deployed to Google AppEngine. Check out the wiki source here: <https://github.com/mirah/mirah/tree/master/examples/wiki>
+The Mirah.org site and Mirah.org wiki are actually written in Mirah and deployed to Google AppEngine. Check out the wiki source here: <https://github.com/mirah/mirah/tree/master/examples/wiki>
 
 About the Name
 ==============
