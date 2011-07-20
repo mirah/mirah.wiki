@@ -20,6 +20,7 @@ Note also that fixnum is a synonym for "int" in this case.  You can use either o
 ## More
 
 More samples may be found at Howto and on [github] [1]
-See also MirahHowto
+
+See also [[MirahHowto]]
 
   [1]: https://github.com/mirah/mirah/tree/master/examples
