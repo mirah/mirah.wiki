@@ -1,4 +1,4 @@
-# \MirahFeatures
+# MirahFeatures
 
 Mirah's design is centered around a few simple principals:
 
