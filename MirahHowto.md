@@ -41,11 +41,6 @@ By default mirah compiles to bytecode, and executes that.  You can also convert 
 
      $ mirahc --java file.mirah # create folder File with .java files in it
      
-
-
-----------
-
-
 How are Java Interfaces Defined/Implemented in Mirah?
 ----------------------------------------
 
@@ -62,19 +57,12 @@ How are Java Interfaces Defined/Implemented in Mirah?
       def somethingElse(x:int):int;end
     end
 
-
-----------
-
-
 How do you use an anonymous class?
 ------------------------------
 
 In general if a method accepts an interface, and that interface only defines one method, then you pass it in as a block.
 
 ref: https://github.com/mirah/mirah/blob/master/examples interfaces
-
-
---------------
 
 How are exceptions coded in Mirah?
 ----------------------------------
@@ -142,17 +130,10 @@ void methods as if they return self.
     y = A.new.foo  # y is an A
     x = B.new.bar  # x is a B
 
-----------
-
-
 How to set visibility (public, private etc.) in Mirah?
 ----------------------------------------
 
 Visibility is set the same as in a ruby script.  
-
-
-----------
-
 
 How to use Java annotations in Mirah?
 -------------------------------------
