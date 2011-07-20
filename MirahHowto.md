@@ -1,7 +1,3 @@
-Mirah Howto
------------
-
-
 Calling Java Libraries
 ----------------
 
