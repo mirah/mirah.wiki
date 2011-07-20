@@ -21,7 +21,7 @@ Mirah supports various mechanisms for compile-time metaprogramming and macros. M
 
 Because Mirah directly targets the JVM's type system and JVM bytecode, it performs exactly as well as Java.
 
-More about => MirahFeatures
+More about => [[MirahFeatures]]
 
 Getting Started
 ===============
