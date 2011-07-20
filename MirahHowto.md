@@ -88,19 +88,12 @@ use the throws macro.
 This is only required if you are using the java backend 
 as the .class backend does not check exceptions.
 
-
-----------
-
-
 How to use final
 ----------------
 
 There is not currently a way to declare variables final, but this will likely be added in the future. In addition, we are considering options for declaring entire classes immutable (or mutable only in constructor) and for declaring local variables as write-once (essentially equivalent to final local variables in Java.
 
 Mirah presently opts to present mutable local variables for closures, to better imitate Ruby's mutable closure scopes. This may change or be augmented with immutable closure scopes in the future.
-
-----------
-
 
 How to use void
 ---------------
