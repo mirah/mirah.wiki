@@ -1,3 +1,0 @@
-Welcome to the Mirah Programming Language wiki!
-
-[[Contributing & Commit Access]]
