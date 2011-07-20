@@ -1,8 +1,3 @@
-Macros
-------
-
-----
-
 Mirah supports macros for compile time code generation. Macros are functions that operate on nodes of the parsed Mirah [AST][1] at compile time and return a new node for the tree. In this way, they are much more similar (especially in expressivity) to macros in Lisp than those implemented by a C pre-processor (which simply operate on text strings).
 
 Macros are defined by prefixing a function definition with "macro", and macro functions *must* return an instance of Node.
