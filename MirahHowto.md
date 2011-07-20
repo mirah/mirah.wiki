@@ -218,7 +218,7 @@ eventually mirah wants to also support "0L" type syntax.
 
 Macros
 ---------------------
-See http://www.mirah.org/wiki/Macros for how to implement your own mirah macros them.
+See [[Macros]] for how to implement your own mirah macros them.
 
 
 Importing
