@@ -1,4 +1,3 @@
-
 ## Install
 
 Mirah is under active development so I recommend installing from the [[git repository|https://github.com/mirah/mirah]] as explained in the [[read me|https://github.com/mirah/mirah/blob/master/README.txt]].  Note that the commands below are from Mirah's readme and are released under Mirah's [[Apache 2.0 license|https://github.com/mirah/mirah/blob/master/LICENSE]].
@@ -50,6 +49,7 @@ end
 ```
 
 Compile the mirah example to Java source with the following command:
+
 ```bash
 mirahc -c gwt-user-2.3.0.jar -j run.mirah
 ```
