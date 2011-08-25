@@ -1,6 +1,6 @@
 ## Install
 
-Mirah is under active development so I recommend installing from the [[git repository|https://github.com/mirah/mirah]] as explained in the [[read me|https://github.com/mirah/mirah/blob/master/README.txt]].  The bash commands from the readme are reproduced below (and fall under under Mirah's [[Apache 2.0 license|https://github.com/mirah/mirah/blob/master/LICENSE]]).
+Mirah is under active development so I recommend installing from the [[git repository|https://github.com/mirah/mirah]] as explained in the [[readme|https://github.com/mirah/mirah/blob/master/README.txt]].  The bash commands from the readme are reproduced below (and fall under under Mirah's [[Apache 2.0 license|https://github.com/mirah/mirah/blob/master/LICENSE]]).
 
 ```bash
 # Copy and paste into a bash shell.
