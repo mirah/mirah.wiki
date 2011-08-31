@@ -1,4 +1,4 @@
-<center><img src="http://i.min.us/imc8fs.png"/></center>
+<center><img src="http://i.minus.com/imc8fs.png"/></center>
 
 The Mirah Programming Language
 =============================
