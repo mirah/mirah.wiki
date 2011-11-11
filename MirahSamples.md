@@ -47,7 +47,7 @@ str = 'non-interpolated string'
 str2 = "interpolated is better than #{str}"
 answer = 42
 pi = 3.14159265358979323846264
-regex = /(cow)+/
+regex = /\d(cow)+\w\\/ # in Java, this would be "\\\\d(cow)+\\\\w\\\\\\\\"
 ```
 
 ## Closures
@@ -87,6 +87,10 @@ Semicolons are only required when separating lines of code that occur on the sam
 ```ruby
 a = 'hello goodbye'
 split = str.split ' '
+split.each do |str|
+  str += 'foo'; puts str
+end
+```
 
 ## Defining methods
 
@@ -136,6 +140,8 @@ Import syntax is as in Java, except that the trailing semicolon is again optiona
 import java.util.ArrayList
 import javax.swing.JFrame
 ```
+
+As in Java, the `java.lang` package is implicitly imported.
 
 ## Fibonacci
 
