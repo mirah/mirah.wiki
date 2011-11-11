@@ -36,6 +36,58 @@ def add_one(a:int)
 end
 ```
 
+## Literals
+
+Mirah supports most of Ruby's literals. Strings are enclosed in `"` or `'` characters, with only the `"`
+form supporting interpolation. Literal integer and double values are as in Ruby. Regular expression literals
+are as in Ruby, enclosed in `/` characters.
+
+```ruby
+str = 'non-interpolated string'
+str2 = "interpolated is better than #{str}"
+answer = 42
+pi = 3.14159265358979323846264
+regex = /(cow)+/
+```
+
+## Closures
+
+Closures take the same form as Ruby blocks, supporting both `do ... end` and `{ ... }` forms and applying
+the same precedence rules as in Ruby (with `do ... end` applying to the outermost in a chain of calls and
+`{ ... }` applying to the innermost). Parameters are specified as in Ruby, and generally infer their type
+from use.
+
+```ruby
+str = '1 2 3 4 5'
+str.split.each do |x| # x is a String
+  puts x + 10
+end
+```
+
+Closures are generally defined in two ways: as macro expansions or as anonymous implementations of an
+interface. The `each` example above is a macro available on all array and java.util.Collection types, and
+expands inline to a simple loop. The next example, creating a new java.lang.Thread, uses the closure body
+as an anonymous implementation of java.lang.Runnable.
+
+```ruby
+thread = Thread.new do
+  # this is the public void run() body
+  10.times {|i| puts "Hooray for iteration #{i}"}
+end
+thread.start
+```
+
+Note that since this is a java.lang.Thread, a call to Thread#start is required, where in Ruby the thread is
+started on creation. 
+
+## Optional semicolons and parentheses
+
+Semicolons are only required when separating lines of code that occur on the same line of a script. Parentheses are required only when necessary to disambiguate long strings of code.
+
+```ruby
+a = 'hello goodbye'
+split = str.split ' '
+
 ## Defining methods
 
 Methods are defined using the same syntax as Ruby, but in most cases arguments must be explicitly typed.
@@ -74,6 +126,15 @@ class AmazingClass
     @amazing = true # set amazing to 'true'
   end
 end
+```
+
+## Importing Classes
+
+Import syntax is as in Java, except that the trailing semicolon is again optional.
+
+```ruby
+import java.util.ArrayList
+import javax.swing.JFrame
 ```
 
 ## Fibonacci
