@@ -22,9 +22,10 @@ eg
 ```
 
 The versions to change appear in
+* `pom.xml`
+(the following have the version in two places)
 * `maven/mirah-complete/pom.xml`
 * `maven/mirah/pom.xml`
-* `pom.xml`
 
 # Add History to History.txt
 
