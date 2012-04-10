@@ -90,3 +90,7 @@ If you use JRuby, you may need to install `jruby-openssl` to get it to work.
 Go to the [downloads tab](https://github.com/mirah/mirah/downloads) on GitHub and upload the zip file for the release from `/dist`
 
 ## TODO Maven
+
+# Update Version to *.dev, *-SNAPSHOT
+
+changing the same set of files, go and bump the version number to the next release, adding `.dev` in `lib/mirah/version.rb` and `-SNAPSHOT` in the `pom.xml` files.
