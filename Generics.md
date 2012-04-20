@@ -1,6 +1,6 @@
 Mirah has support for *using* generics. That is, you can use classes, like the Collections framework, that have generics, and Mirah will infer the types correctly. There is no support yet for defining generic classes in Mirah.
 
-** Caveats
+## Caveats
 
 - Nesting of return types is only allowed to one level. So if I have an `ArrayList<String>` and there's some method that returns `<ArrayList<Iterator<E>>`, it will not be properly matched. I have not found any such method to test on. Return types like `E` and `Iterator<E>` will match properly.
 - Only single `extends` and `implements` bounds are supported. Constraints like `<? implements Serializable, Cloneable>` will fail with an error message explaining this limitation. This limitation should not impede the important use case of the Collections library, and hopefully not much else either.
@@ -9,7 +9,7 @@ Mirah has support for *using* generics. That is, you can use classes, like the C
 - The above two points can affect the public API of a Mirah class that uses generics internally. You can control the inferred type by judicious use of casting. There is currently no syntax to explicitly set the type variables; we were considering the syntax `ArrayList.new<String>()` but are open to suggestions. That may be added as part of my work on defining generic classes in Mirah, but we've proven that we can infer the type variables without having them specified anywhere.
 - Methods that have their own type parameters are not supported. In particular, this means you can't use `Collections.sort()` and the like.
 
-** Mirah methods and generics
+## Mirah methods and generics
 
 Mirah methods expecting or returning generic types need to be careful. The following is an inference error:
 ```
@@ -31,7 +31,7 @@ Note that
 ```
 does work as expected.
 
-** Future Plans
+## Future Plans
 
 In rough order of highest to lowest priority, I'm intending to add:
 
