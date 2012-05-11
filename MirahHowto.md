@@ -157,17 +157,17 @@ Though in reality it's just syntactic sugar for a large iterator loop.
 How to declare a variable's type but with value null
 --------------------------------
 
-p = Printer(nil)
+    p = Printer(nil)
 
 Primitive arrays
 ------------------------------
-str_ary = String[5]
-int_ary = int[5]
+    str_ary = String[5]
+    int_ary = int[5]
 
 or an array of any type
 
-classes = Class[1] 
-classes[0] = Long.class
+    classes = Class[1] 
+    classes[0] = Long.class
 
 Operators
 ------------------------------
@@ -178,11 +178,11 @@ Also note that you can name methods with ruby style syntax, like "solid?" and "d
 casting/declaring primitive types
 ----------------------
 The default value for a number is int or long if the number is large
-a = 0 # int
-b = 4_000_000_000 # long
+    a = 0 # int
+    b = 4_000_000_000 # long
 
-a = long(0) # long 0
-b = short(0) # short 0
+    a = long(0) # long 0
+    b = short(0) # short 0
 
 eventually mirah wants to also support "0L" type syntax.
 
@@ -195,20 +195,20 @@ Importing
 ---------------------
 Imports are the same as java, without a need for a trailing colon:
 
-import java.util.HashMap
-import java.util.*
+    import java.util.HashMap
+    import java.util.*
 
 you can also rename things for convenience sake:
 
-import java.util.HashMap as H
-H.new
+    import java.util.HashMap as H
+    H.new
 
 Profiling
 -----------------------
 
 As with any java program, where ProfileStev.class was created for me by mirah:
 
-$ java -agentlib:hprof=cpu=samples ProfileStev
+    $ java -agentlib:hprof=cpu=samples ProfileStev
 
 
 Re-use Blocks
