@@ -146,7 +146,7 @@ Use square brackets instead of parens around the values:
 How to do foreach (for loop)
 -------------------------------------
 
-I believe you do it just by using the "each" method.
+I believe you do it just by using the "`each`" method.
 
     import java.util.ArrayList
     b = ArrayList.new [1,2,3]
@@ -171,20 +171,21 @@ or an array of any type
 
 Operators
 ------------------------------
-NB that currently mirah uses java's default "a == b" operator if you use "==" within mirah.  this is almost always wrong if you are comparing objects, but works for integers and objects with the same object id, so plan accordingly.
+NB that currently mirah uses java's default "`a == b`" operator if you use "==" within mirah.  this is almost always wrong if you are comparing objects, but works for integers and objects with the same object id, so plan accordingly.
 
-Also note that you can name methods with ruby style syntax, like "solid?" and "def +(o:Object); end" and call them using that same method name, just realize these method names are not standard for java, so won't be easily callable from java, and if you uses mirahc to generate java files from them, they won't compile with javac as this is a limitation of the java parser.  Not mirah though, it can use them.
+Also note that you can name methods with ruby style syntax, like "`solid?`" and "`def +(o:Object); end`" and call them using that same method name, just realize these method names are not standard for java, so won't be easily callable from java, and if you uses mirahc to generate java files from them, they won't compile with javac as this is a limitation of the java parser.  Not mirah though, it can use them.
 
 casting/declaring primitive types
 ----------------------
 The default value for a number is int or long if the number is large
+
     a = 0 # int
     b = 4_000_000_000 # long
 
     a = long(0) # long 0
     b = short(0) # short 0
 
-eventually mirah wants to also support "0L" type syntax.
+eventually mirah wants to also support "`0L`" type syntax.
 
 Macros
 ---------------------
