@@ -91,6 +91,8 @@ Go to the [downloads tab](https://github.com/mirah/mirah/downloads) on GitHub an
 
 ## TODO Maven
 
+look at `maven/README.txt`
+
 # Update Version to *.dev, *-SNAPSHOT
 
 changing the same set of files, go and bump the version number to the next release, adding `.dev` in `lib/mirah/version.rb` and `-SNAPSHOT` in the `pom.xml` files.
