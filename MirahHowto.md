@@ -34,7 +34,7 @@ Because Ruby's standard for object construction is to call a "new" method on a t
 
 Note again that no types are actually declared here, and the types of 'list' and 'sb' are inferred from the results of constructing ArrayList and StringBuffer.
 
-Outputting java code
+Outputting java code (Deprecated in next release(0.0.12))
 ----------------
 
 By default mirah compiles to bytecode, and executes that.  You can also convert straight to "java", like
