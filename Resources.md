@@ -14,8 +14,8 @@ Mailing List:
 <http://groups.google.com/group/mirah/>
 
 
-Issue Navigator  
-<http://code.google.com/p/mirah/issues/list>
+Github Issues
+<http://github.com/mirah/mirah/issues>
 
 * * *
 
