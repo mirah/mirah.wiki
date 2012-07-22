@@ -62,7 +62,8 @@ To build the gem and zip files, just run the `dist` task.
 $ rake dist
 ```
 
-# check the gem
+# Testing the artifacts
+## check the gem
 
 If you're using rvm, create a new gemset for jruby. If not, you uninstall mirah if it's installed. Then install the gem from the .gem file and double check that the mirah binary works.
 
@@ -71,6 +72,13 @@ $ gem install pkg/mirah-*-java.gem
 # ... install notes
 $ mirah -e 'puts "it appears to be working"'
 it appears to be working
+```
+
+## check the jar
+
+```
+java -cp dist/mirah-complete.jar org.mirah.MirahCommand run test.mirah
+1
 ```
 
 # push the artifacts
