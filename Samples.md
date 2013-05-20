@@ -163,8 +163,6 @@ Note also that fixnum is a synonym for "int" in this case.  You can use either o
 
 ## More
 
-More samples may be found at Howto and on [github] [1]
-
-See also [[MirahHowto]]
+More samples may also be found on the [tutorials](Tutorials) page and in the [examples][1] directory.
 
   [1]: https://github.com/mirah/mirah/tree/master/examples
