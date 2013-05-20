@@ -1,4 +1,4 @@
-# MirahFeatures
+# Features
 
 Mirah's design is centered around a few simple principals:
 
@@ -38,6 +38,6 @@ In general, Mirah could be seen as a "Ruby with static types", though Mirah is n
 
 Mirah is more a repurposing of Ruby's syntax to a flexible toolchain suitable for compiling to any number of type systems and runtimes with maximum performance.
 
-  - [[MirahSamples]]
+  - [[Samples]]
 
  [1]: http://en.wikipedia.org/wiki/Type_inference
