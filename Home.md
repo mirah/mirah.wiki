@@ -21,7 +21,7 @@ Mirah supports various mechanisms for compile-time metaprogramming and macros. M
 
 Because Mirah directly targets the JVM's type system and JVM bytecode, it performs exactly as well as Java.
 
-Read more about Mirah's specific language features [here](Features).
+Read more about Mirah's specific language features [[here|Features]].
 
 Getting Started
 ===============
@@ -38,9 +38,9 @@ Test it out by running:
 
 `mirah -e 'puts "Hello, Mirah!"'`
 
-Then, get your hands dirty by reading through our [tutorials](Tutorials) page or by checking out the [examples](https://github.com/mirah/mirah/tree/master/examples) directory in our GitHib repository.
+Then, get your hands dirty by reading through our [[tutorials|Tutorials]] page or by checking out the [examples](https://github.com/mirah/mirah/tree/master/examples) directory in our GitHib repository.
 
-When you're ready to tackle more advanced topics, read through the pages covering [generics](Generics) and [macros](Macros).
+When you're ready to tackle more advanced topics, read through the pages covering [[generics|Generics]] and [[macros|Macros]].
 
 Contributing
 ============
