@@ -1,7 +1,13 @@
 Mirah is inspired by Ruby, but it is a different language. It has a different parser. While we've worked to support most of Ruby's handy syntactical structures, the parser doesn't support quite a few. Also, as a static language, Mirah's metaprogramming gymnastic abilities are not as flexible as Ruby, and look a bit different.
 
-case expressions
--------------------
+#Object Model
+
+The trickiest thing about coming to Mirah from Ruby is that Mirah uses the JVM's object model, which has all sorts of interesting implications. One of them is that classes are *not* objects. Mirah pretends that they are objects for some syntax constructions, but if you start getting into using inheritance and class methods, they may not work as you expect.
+
+#Syntax
+
+##case expressions
+
 In Ruby you can write
 
 ```ruby
@@ -20,8 +26,8 @@ end
 Mirah doesn't currently support case expressions, though there's an issue for it https://github.com/mirah/mirah-parser/issues/6
 
 
-destructured assignment
-------------------------
+##destructured assignment
+
 
 Mirah doesn't support destructured assignment, but I think it would be awesome to. It's also guarded by a parser limitation.
 
