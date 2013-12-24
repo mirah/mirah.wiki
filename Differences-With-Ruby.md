@@ -1,0 +1,35 @@
+Mirah is inspired by Ruby, but it is a different language. It has a different parser. While we've worked to support most of Ruby's handy syntactical structures, the parser doesn't support quite a few. Also, as a static language, Mirah's metaprogramming gymnastic abilities are not as flexible as Ruby, and look a bit different.
+
+case expressions
+-------------------
+In Ruby you can write
+
+```ruby
+case thing
+when :foo, :bar
+  puts "foo or bar"
+when 1, 2, 4..8
+  puts "a num"
+when String  
+  puts "stringy"
+else
+  puts "something else"
+end
+```
+
+Mirah doesn't currently support case expressions, though there's an issue for it https://github.com/mirah/mirah-parser/issues/6
+
+
+destructured assignment
+------------------------
+
+Mirah doesn't support destructured assignment, but I think it would be awesome to. It's also a parser thing.
+
+Destructured assignment in Ruby has two forms. The first is 
+
+```ruby
+a, b, c = 1, 2, 3
+# => [1,2,3]
+# a=1;b=2;c=3
+```
+
