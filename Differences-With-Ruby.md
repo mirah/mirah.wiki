@@ -23,13 +23,28 @@ Mirah doesn't currently support case expressions, though there's an issue for it
 destructured assignment
 ------------------------
 
-Mirah doesn't support destructured assignment, but I think it would be awesome to. It's also a parser thing.
+Mirah doesn't support destructured assignment, but I think it would be awesome to. It's also guarded by a parser limitation.
 
-Destructured assignment in Ruby has two forms. The first is 
+Destructured assignment is where have a pattern of variables on the left side of the assignment, that matches the structure on the right. Ruby then figures out which right hand side things go in which left hand side variables.
+
+Ruby's implementation is very flexible. Some examples
 
 ```ruby
 a, b, c = 1, 2, 3
 # => [1,2,3]
-# a=1;b=2;c=3
+# a = 1; b = 2; c = 3
+a, (b, c) = [1, [2, [3, 4]]]
+# => [1, [2, [3, 4]]]
+# a = 1; b = 2; c = [3, 4]
 ```
 
+For a more exhaustive description, check out http://po-ru.com/diary/destructuring-assignment-in-ruby/
+
+At a minimum, it'd be nice if Mirah supported both
+```ruby
+a, b, c = 1, 2, 3
+```
+
+```ruby
+a, b, c = [1, 2, 3]
+```
