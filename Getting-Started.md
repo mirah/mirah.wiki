@@ -24,9 +24,13 @@ Current and previous binary distributions can be directly downloaded from our [[
 Usage
 =====
 
+### Basic usage
+
 (include some basic Mirah usage highlights and summary here)
 
 To see additional examples of how to use Mirah in the real-world, check out our [[Usage]] page.
+
+### Differences from other languages
 
 If you're coming to Mirah from another programming language, be sure to check out our pages highlighting the differences between Mirah and some of the other popular programming languages:
 
@@ -34,7 +38,17 @@ If you're coming to Mirah from another programming language, be sure to check ou
 * [[Differences from Java]]
 * [[Differences from Python]]
 
-Tutorials
-=========
+### Tutorials
 
 For step-by-step recipes that explore various aspects of Mirah in greater detail, be sure to check out our growing compilation of tutorials on the [[Tutorials]] page.
+
+Troubleshooting
+===============
+
+Need help troubleshooting a strange compiler error or frustrating piece of code? Try these resources first:
+
+* Visit our [[Troubleshooting]] page for a list of the most common Mirah problems and some possible solutions.
+* If that doesn't help, pop over to the Issues tracker and see if your problem has been addressed in a closed issue.
+* If you're still stuck, post your questions to the [Mirah mailing list][1] or visit the #mirah IRC channel on Freenode for some live help.
+
+[1]: http://groups.google.com/group/mirah
