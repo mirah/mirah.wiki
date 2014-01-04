@@ -3,7 +3,7 @@ Installation
 
 ### JRuby
 
-If you're using JRuby, you can install the latest version of Mirah as a gem from the command line:
+If you're using JRuby, you can install the latest version of the Mirah gem from the command line:
 
 `gem install mirah`
 
@@ -15,16 +15,16 @@ If successful, you should see `Hello, Mirah!` in your terminal window.
 
 ### Maven
 
-If you're using Maven, check out the sample [[Maven project|https://github.com/mirah/mirah/tree/master/examples/maven]] in the repository for an example of how to integrate Mirah with your Maven environment.
+If you're using Maven, check out the [[sample Maven project|https://github.com/mirah/mirah/tree/master/examples/maven]] in the repository for an example of how to integrate Mirah with your Maven environment.
 
 ### Binary packages
 
-Current and previous binary distributions can be directly downloaded from our [[Downloads|https://github.com/mirah/mirah/downloads]] page.  Follow the instructions in the enclosed README.txt file for directions on how to install each distribution on to your local machine.
+Current and previous binary distributions can be directly downloaded from our [[Downloads|https://github.com/mirah/mirah/downloads]] page.  Follow the instructions in the enclosed README.txt file for directions on how to install each distribution onto your local machine.
 
 Usage
 =====
 
-(include some base Mirah usage highlights and summary here)
+(include some basic Mirah usage highlights and summary here)
 
 To see additional examples of how to use Mirah in the real-world, check out our [[Usage]] page.
 
@@ -32,7 +32,7 @@ If you're coming to Mirah from another programming language, be sure to check ou
 
 * [[Differences from Ruby]]
 * [[Differences from Java]]
-* [[Differences from Scala]]
+* [[Differences from Python]]
 
 Tutorials
 =========
