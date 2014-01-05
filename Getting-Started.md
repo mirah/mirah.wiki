@@ -26,7 +26,32 @@ Usage
 
 ### Basic usage
 
-(include some basic Mirah usage highlights and summary here)
+Similar to Ruby, running programs with Mirah can be easily handled with a single call from the command line.  Unlike Ruby, however, Mirah can also compile programs into Java .class files that can then be packaged into a JAR file and consumed many different JVMs.  To handle these two different tasks, the Mirah package contains two executables: `mirah` for running scripts, and `mirahc` for compiling scripts.
+
+#### Run an inline script
+
+Running a quick inline script through the `mirah` runner is a great way to test pieces of code outside of your normal workflow.  In this example, we use the `-e` command line switch to pass our inline script to Mirah using single quotes:
+
+`mirah -e 'def result:String; "Hi!"; end; puts result;'`
+
+#### Run a saved script
+
+Similarly, running a single script saved to disk through the `mirah` runner can be easily achieved with a similar command line call.  In this example, we create a test script called `Test.mirah`, save it to disk, and then pass that script name to Mirah for evaluation:
+
+```ruby
+# Test.mirah
+
+def result:String
+  "Hi!"
+end
+
+puts result
+```
+
+```
+$ mirah Test.mirah
+Hi!
+```
 
 To see additional examples of how to use Mirah in the real-world, check out our [[Usage]] page.
 
