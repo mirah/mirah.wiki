@@ -30,6 +30,10 @@ Usage
 
 To see additional examples of how to use Mirah in the real-world, check out our [[Usage]] page.
 
+### Tutorials
+
+Whether you want to start by writing your first Mirah program or you're curious how to code a certain design pattern, be sure to check out our growing compilation of [[Tutorials]] for step-by-step recipes that explore various aspects of Mirah in greater detail.
+
 ### Differences from other languages
 
 If you're coming to Mirah from another programming language, be sure to check out our pages highlighting the differences between Mirah and some of the other popular programming languages:
@@ -38,9 +42,9 @@ If you're coming to Mirah from another programming language, be sure to check ou
 * [[Differences from Java]]
 * [[Differences from Python]]
 
-### Tutorials
+### Command reference
 
-For step-by-step recipes that explore various aspects of Mirah in greater detail, be sure to check out our growing compilation of tutorials on the [[Tutorials]] page.
+Curious about what data types Mirah supports?  Need to see which version of Mirah supports a particular command or feature?  Be sure to check out our handy [[Command Reference]] page for a summarized listing of all data types, commands, and other language meta data.
 
 Troubleshooting
 ===============
