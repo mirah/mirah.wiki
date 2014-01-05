@@ -1,6 +1,8 @@
 Release Process
 ==============
 
+To begin with, the build should be passing on Travis-CI
+
 #Update Versions
 
 ##Ruby library version
