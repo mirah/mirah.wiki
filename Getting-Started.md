@@ -53,7 +53,41 @@ $ mirah Test.mirah
 Hi!
 ```
 
-To see additional examples of how to use Mirah in the real-world, check out our [[Usage]] page.
+#### Compile an inline script
+
+Compiling a quick inline script through the `mirahc` compiler works the same way as the `mirah` runner, only instead of directing it's output to the command line (or stdout), the compiler will direct it's output into a single file called `DashE.class`.  In this example, we use the same `-e` command line switch to pass our inline script to Mirah using single quotes:
+
+`mirahc -e 'def result:String; "Hi!"; end; puts result;'`
+
+This should result in the creation of a complied `DashE.class` in the current directory containing our inline script code.
+
+#### Compile a saved script
+
+Similar to running a saved script, compiling a single script works with a quick call to the `mirahc` compiler.  In this example, we create a test script called `Test.mirah`, save it to disk, and then pass that script name to Mirah for compilation:
+
+```ruby
+# Test.mirah
+
+def result:String
+  "Hi!"
+end
+
+puts result
+```
+
+```
+$ mirahc Test.mirah
+Parsing...
+  Test.mirah
+Inferring types...
+Compiling...
+  Test.mirah
+Done!
+```
+
+This should produce a file named `Test.class` in the current directory containing our saved script code.
+
+For additional examples of running and compiling programs with Mirah, please check out our [[Usage]] page.
 
 ### Tutorials
 
