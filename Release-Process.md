@@ -56,9 +56,11 @@ $ git push --tags
 
 # build the distribution artifacts
 
+Ensure you're building for Java 6.
 To build the gem and zip files, just run the `dist` task.
 
 ```
+$ rake clean clobber
 $ rake dist
 ```
 
