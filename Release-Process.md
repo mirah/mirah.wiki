@@ -5,6 +5,9 @@ To begin with, the build should be passing on Travis-CI
 
 #Update Versions
 
+## Self-hosted version
+`src/org/mirah/tool/mirahc.mirah` change `@@VERSION`
+
 ##Ruby library version
  
 In `lib/mirah/version.rb`, change Mirah::VERSION to the release version, eg `0.0.11.dev` to `0.0.11`.
