@@ -54,3 +54,52 @@ a, b, c = 1, 2, 3
 ```ruby
 a, b, c = [1, 2, 3]
 ```
+
+#  Stuff in Ruby that is/isn't supported, or is different
+
+## =begin / =end
+
+Rib Rdb writes: "The new parser doesn't support this".  Use single
+line comments instead
+
+## The object model
+
+The ruby object model is not the same as the java object model.  The
+difference people seem to come up against most often is in static
+methods.  Rib Rdb again: " Static and instance methods are all lumped
+together, so you can't have an instance method with the exact same
+name/arguments as a static method.  I believe the same thing goes for
+fields"
+
+You may also run into inheritance issues: see e.g.
+
+http://groups.google.com/group/mirah/msg/5a8923432da594ed
+
+## Extending an existing Java class 
+
+is not currently supported, but is on the roadmap:
+
+http://groups.google.com/group/mirah/msg/b3d5b34f9be0ecf8
+
+## optional args : not supported, use method polymorphism instead
+
+mirah doesn't do optional method args in the ruby way.  However, you
+can (like java) have have multiple methods with the same name and
+different arguments
+
+## HEREDOC is supported
+
+http://groups.google.com/group/mirah/browse_thread/thread/b9cec92232187890
+
+## the ruby standard library
+
+The Ruby standard library is by and large not part of Mirah: try using
+the equivalent Java functionality instead where available.  For example,
+
+"You can use Collections.sort(list) {|a, b| ... } 
+
+There's also Arrays.sort, but I don't think we support converting
+arrays to Object[], so you'd have to use
+Collections.sort(Arrays.asList(array)) {...} "
+
+http://groups.google.com/group/mirah/msg/d6b0a971d61c17ae
