@@ -65,7 +65,6 @@ Ensure you're building for Java 6.
 To build the gem and zip files, just run the `dist` task.
 
 ```
-$ rake clean clobber
 $ rake dist
 ```
 
@@ -100,9 +99,11 @@ $ gem push pkg/mirah-*-java.gem
 
 If you use JRuby, you may need to install `jruby-openssl` to get it to work.
 
-## uploading the zip file to GitHub
+## uploading the zip file to google code
 
-Go to the [downloads tab](https://github.com/mirah/mirah/downloads) on GitHub and upload the zip file for the release from `/dist`
+
+
+Upload the zip file for the release from `/dist` to code.google.com somehow.
 
 ## Maven (tentative)
 
