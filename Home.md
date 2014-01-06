@@ -43,17 +43,17 @@ Contributing
 
 The Mirah project welcomes new feature requests, bug fix patches, and any other suggestions for improvement.  For more information on contributing to the Mirah project, please see our [[Contributions]] page.  You may also direct questions about contributions to the [Mirah mailing list][2].
 
-Wiki
-====
-
-The [Mirah.org](http://mirah.org) site and wiki are actually written in Mirah and deployed to Google AppEngine.  To see the source code for the wiki engine, check out the [source code](https://github.com/mirah/mirah/tree/master/examples/wiki).
-
 Resources
 =========
 
 Current and archived discussions about the Mirah project can be found on the public [Mirah mailing list][2].  You may also reach members of the development team in the #mirah IRC channel on FreeNode.
 
 Additional project resources may be found in the page sidebar or on our [[Resources]] page.
+
+Showcase
+========
+
+Curious to see who is using Mirah and what you can build with it?  Check out our [[Showcase]] page for some examples of Mirah in the wild!
 
 About the Name
 ==============
