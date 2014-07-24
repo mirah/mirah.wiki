@@ -81,6 +81,8 @@ is not currently supported, but is on the roadmap:
 
 http://groups.google.com/group/mirah/msg/b3d5b34f9be0ecf8
 
+**EDIT** This is supported now.
+
 ## optional args : not supported, use method polymorphism instead
 
 mirah doesn't do optional method args in the ruby way.  However, you
