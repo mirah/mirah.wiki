@@ -6,7 +6,7 @@ To begin with, the build should be passing on Travis-CI
 #Update Versions
 
 ## Self-hosted version
-`src/org/mirah/tool/mirahc.mirah` change `@@VERSION`
+`src/org/mirah/tool/mirah_arguments.mirah` change `@@VERSION`
 
 ##Ruby library version
  
@@ -99,18 +99,15 @@ $ gem push pkg/mirah-*-java.gem
 
 If you use JRuby, you may need to install `jruby-openssl` to get it to work.
 
-## uploading the zip file to google code
+## uploading the zip file to github
 
+Go to the releases page, and create a draft release for the tag you just pushed.
 
-
-Upload the zip file for the release from `/dist` to code.google.com somehow.
+Upload the zip file for the release from `dist`.
 
 ## Maven (tentative)
 
-
-    mvn clean deploy
-
-or try looking at `maven/README.txt`
+Follow the instructions in the README in the maven directory.
 
 # Update Version to *.dev, *-SNAPSHOT
 
