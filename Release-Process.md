@@ -32,6 +32,8 @@ The versions to change appear in
 * `maven/mirah-complete/pom.xml`
 * `maven/mirah/pom.xml`
 
+Commit the version changes with a message like `Bump version to <new-version>`.
+
 # Add History to History.txt
 
 Get the commits since the last tagged release in oneline format.
